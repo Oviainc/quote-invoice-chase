@@ -8,6 +8,14 @@
 
 ![Preview of the tool: document editor and reminder composer side by side](assets/preview.svg)
 
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+
+Quote, Invoice, Chase is one of the free tools we publish as a front door to that practice. It sits on the OVIA service map on the follow-up on quotes and invoices line: the rhythm this kit runs by hand, quote, invoice, reminder, record, is the same rhythm the managed service runs end to end for a client. The kit itself stays free, local-first and complete, and everything recorded in it stays in the browser.
+
+Editions: this README is published here in English, and in [French](README.fr.md) and [Spanish](README.es.md) editions with the same content.
+
 ## What we built
 
 We built this kit for the moment every service business knows well: the work is done, the quote was approved, and then the invoice sits unpaid while someone finds the time — and the words — to follow up.
