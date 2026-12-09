@@ -4,6 +4,8 @@
 
 **Herramienta en vivo:** https://oviainc.github.io/quote-invoice-chase/
 
+**Versión 1.0.0:** la primera versión completa del kit, el recorrido completo, del primer presupuesto a los cobros esperados, en inglés, francés y español.
+
 ![Flujo de trabajo: presupuesto, factura, recordatorio, pagado](assets/workflow.svg)
 
 ![Vista previa de la herramienta: el editor de documentos y el compositor de recordatorios, lado a lado](assets/preview.svg)

@@ -4,6 +4,8 @@
 
 **Outil en ligne :** https://oviainc.github.io/quote-invoice-chase/
 
+**Version 1.0.0 :** la première version complète du kit, le parcours entier, du premier devis aux encaissements attendus, en anglais, en français et en espagnol.
+
 ![Flux de travail : devis, facture, relance, payé](assets/workflow.svg)
 
 ![Aperçu de l'outil : l'éditeur de documents et le compositeur de relances côte à côte](assets/preview.svg)

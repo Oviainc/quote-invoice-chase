@@ -4,6 +4,8 @@
 
 **Live tool:** https://oviainc.github.io/quote-invoice-chase/
 
+**Version 1.0.0:** the first complete release of the kit, the full run from first quote to expected receipts, in English, French, and Spanish.
+
 ![Workflow: quote, invoice, reminder, paid](assets/workflow.svg)
 
 ![Preview of the tool: document editor and reminder composer side by side](assets/preview.svg)
