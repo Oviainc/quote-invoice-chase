@@ -77,6 +77,8 @@ Avec cet outil, nous pouvons :
 - Imprimer ou enregistrer n'importe quel document en PDF propre depuis le navigateur
 - Exporter et importer une **sauvegarde JSON** de tout
 
+- **Demander si elle est dans le prochain cycle de paiement** : un contrôle de cycle de paiement rédigé en anglais, en français et en espagnol, adressé à la personne qui paie, lui demande de confirmer que la facture est bien dans son prochain cycle de paiement, d'indiquer la date de ce cycle et de signaler tout élément manquant pour l'y inclure pendant qu'il est encore temps de l'envoyer. Enregistrez la date de cycle nommée par le client et l'étape suivante suggérée attend cette date au lieu de relancer à travers elle ; un cycle qui passe avec la facture encore ouverte la rend à la relance, marquée comme passée. Une vue Cycles de paiement totalise chaque facture ouverte par devise : dans un cycle, cycle passé, demandée sans date nommée, et pas encore demandée.
+
 ## Pour qui nous l'avons construit
 
 Les pigistes, les gens de métier, les consultants, les studios et les petites équipes de services qui facturent leurs clients directement, en particulier les équipes qui travaillent avec des clients dans plus d'une langue et qui en ont assez de réécrire le même devis, la même facture et la même relance délicate à partir de zéro.
@@ -129,6 +131,8 @@ L’interface bascule entre **anglais, français et espagnol**. Surtout, chaque 
 - **La répartition d'un paiement partagé fait aussi partie du registre.** Lorsqu'un seul paiement solde plusieurs factures, la manière dont il a été appliqué, quelles factures, combien pour chacune, sous quelle référence, est consignée sur chaque facture touchée, de sorte que la répartition peut être expliquée au client et rapprochée de la ligne bancaire des mois plus tard, au lieu de vivre dans la mémoire de la personne qui a reçu l'argent.
 - **Il s'insère dans le flux de travail hebdomadaire.** Deviser, facturer et relancer ne sont pas des tâches ponctuelles; c'est le rythme hebdomadaire du fait d'être payé. Un outil qui siège dans ce rythme y reste.
 - **Les clients le voient.** Chaque devis, facture et relance qu'un client reçoit vient d'ici : les contreparties découvrent le kit à travers les documents eux-mêmes.
+
+- **La date de cycle fait aussi partie du dossier** : la date qu'un client nomme pour son cycle de paiement est conservée sur la facture et voyage avec la sauvegarde, de sorte que l'argent programmé n'est jamais confondu avec l'argent espéré, et que l'attente est portée par le dossier, pas par la mémoire.
 
 ## Local d'abord et privé
 

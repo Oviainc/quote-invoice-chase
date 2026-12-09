@@ -77,6 +77,8 @@ Con esta herramienta, podemos:
 - Imprimir o guardar cualquier documento como un PDF limpio desde el navegador
 - Exportar e importar una **copia de seguridad JSON** de todo
 
+- **Preguntar si está en el próximo ciclo de pago**: una comprobación de ciclo de pago redactada en inglés, francés y español, dirigida a la persona que paga, le pide que confirme que la factura está dentro de su próximo ciclo de pago, que diga la fecha de ese ciclo y que indique cualquier dato que falte para incluirla mientras aún hay tiempo de enviarlo. Registre la fecha de ciclo que nombre el cliente y el paso siguiente sugerido espera esa fecha en lugar de cobrar a través de ella; un ciclo que pasa con la factura aún pendiente la devuelve al cobro, marcada como pasada. Una vista de Ciclos de pago totaliza cada factura pendiente por moneda: en un ciclo, ciclo pasado, preguntada sin fecha nombrada y aún no preguntada.
+
 ## Para quién lo construimos
 
 Autónomos, oficios, consultores, estudios y pequeños equipos de servicios que facturan directamente a sus clientes, en especial los equipos que trabajan con clientes en más de un idioma y están cansados de reescribir desde cero el mismo presupuesto, la misma factura y el mismo seguimiento incómodo.
@@ -129,6 +131,8 @@ La interfaz cambia entre **inglés, francés y español**. Y lo que es más impo
 - **El reparto de un pago compartido también forma parte del registro.** Cuando un solo pago liquida varias facturas, cómo se aplicó, qué facturas, cuánto a cada una, con qué referencia, queda registrado en cada factura que tocó, de modo que el reparto puede explicarse al cliente y conciliarse con la línea bancaria meses después, en lugar de vivir en la memoria de quien recibió el dinero.
 - **Se integra en el flujo de trabajo semanal.** Presupuestar, facturar y cobrar no son tareas puntuales; son el ritmo semanal de cobrar. Una herramienta que se sienta en ese ritmo, se queda.
 - **Los clientes lo ven.** Cada presupuesto, factura y recordatorio que recibe un cliente salió de aquí: las contrapartes descubren el kit a través de los propios documentos.
+
+- **La fecha de ciclo también forma parte del registro**: la fecha que un cliente nombra para su ciclo de pago se guarda en la factura y viaja con la copia de seguridad, de modo que el dinero programado nunca se confunde con el dinero esperado, y la espera la lleva el registro, no la memoria.
 
 ## Local primero y privado
 

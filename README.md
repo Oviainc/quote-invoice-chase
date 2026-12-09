@@ -77,6 +77,8 @@ With this tool, we:
 - Print or save any document as a clean PDF from the browser
 - Export and import a **JSON backup** of everything
 
+- **Ask if it is in the next payment run**: a payment run check written in English, French, and Spanish, addressed to the person who pays, asks them to confirm the invoice is inside their next payment run, to name that run's date, and to name anything missing for it to be included while there is still time to send it. Record the run date the client names and the suggested next step waits for that date instead of chasing through it; a run that passes with the invoice still open returns it to the chase, marked as passed. A Payment runs view totals every open invoice by currency: in a run, run passed, asked with no date named, and not asked yet.
+
 ## Who we built it for
 
 Freelancers, trades, consultants, studios, and small service teams who bill clients directly, especially teams who work with clients in more than one language and are tired of rewriting the same quote, invoice, and awkward follow-up from scratch.
@@ -129,6 +131,8 @@ The interface switches between **English, Français, and Español**. More import
 - **The split of a shared payment is part of the record too.** When one payment settles several invoices, how it was applied, which invoices, how much to each, under which reference, is recorded on every invoice it touched, so the allocation can be explained to the client and matched to the bank line months later, instead of living in whoever's memory received the money.
 - **It embeds in the weekly workflow.** Quoting, invoicing, and chasing are not one-off tasks; they are the weekly rhythm of getting paid. A tool that sits in that rhythm stays.
 - **Clients see it.** Every quote, invoice, and reminder a client receives came from here, counterparties discover the kit through the documents themselves.
+
+- **The run date is part of the record too**: the date a client names for their payment run is stored on the invoice and travels with the backup, so scheduled money is never confused with hoped-for money, and the waiting is done by the record, not by memory.
 
 ## Local-first and private
 
