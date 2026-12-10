@@ -78,6 +78,7 @@ Avec cet outil, nous pouvons :
 - Exporter et importer une **sauvegarde JSON** de tout
 
 - **Demander si elle est dans le prochain cycle de paiement** : un contrôle de cycle de paiement rédigé en anglais, en français et en espagnol, adressé à la personne qui paie, lui demande de confirmer que la facture est bien dans son prochain cycle de paiement, d'indiquer la date de ce cycle et de signaler tout élément manquant pour l'y inclure pendant qu'il est encore temps de l'envoyer. Enregistrez la date de cycle nommée par le client et l'étape suivante suggérée attend cette date au lieu de relancer à travers elle ; un cycle qui passe avec la facture encore ouverte la rend à la relance, marquée comme passée. Une vue Cycles de paiement totalise chaque facture ouverte par devise : dans un cycle, cycle passé, demandée sans date nommée, et pas encore demandée.
+- **Envoyer le relevé de compte complet** : un relevé de compte rédigé en anglais, en français et en espagnol liste chaque facture émise pour un client, ce qui a été payé sur chacune et ce qui reste ouvert, avec les totaux par devise et aucun frais nouveau. Il demande au client de comparer le relevé à ses propres écritures et de confirmer le solde, ou de nommer la ligne qui diffère, une facture manquante, un paiement non enregistré ou un crédit absent. Sa composition est consignée sur chaque facture qu'il couvre, et une vue Relevés de compte regroupe chaque compte client par devise : factures portées, facturé, réglé, encore ouvert, et combien de ses factures un relevé a couvertes.
 
 ## Pour qui nous l'avons construit
 
@@ -85,7 +86,7 @@ Les pigistes, les gens de métier, les consultants, les studios et les petites �
 
 ## Trilingue, vraiment
 
-L’interface bascule entre **anglais, français et espagnol**. Surtout, chaque document porte sa propre langue : un client qui reçoit des documents en français reçoit une facture en français et des relances en français, même si nous travaillons en anglais au quotidien. Les modèles de relance sont écrits dans chaque langue, avertissement, polie, ferme et finale, et il en va de même des trois relances de devis, premier message, relance et mot de clôture, de la demande d’acompte, de l’offre de plan de paiement, de la confirmation de promesse, de l’accusé de réception du litige, de l’avoir, de la note de retenue, de la note de remboursement, de la note de paiement retourné, de la demande d'explication de paiement incomplet, de l'avis de changement de coordonnées de paiement, de la confirmation d’avis de paiement, de la confirmation de livraison, de la demande de libération de la retenue de garantie, du remerciement pour paiement reçu du mot au contact de paiement et du contrôle de réception, sans passer par une traduction automatique mot à mot.
+L’interface bascule entre **anglais, français et espagnol**. Surtout, chaque document porte sa propre langue : un client qui reçoit des documents en français reçoit une facture en français et des relances en français, même si nous travaillons en anglais au quotidien. Les modèles de relance sont écrits dans chaque langue, avertissement, polie, ferme et finale, et il en va de même des trois relances de devis, premier message, relance et mot de clôture, de la demande d’acompte, de l’offre de plan de paiement, de la confirmation de promesse, de l’accusé de réception du litige, de l’avoir, de la note de retenue, de la note de remboursement, de la note de paiement retourné, de la demande d'explication de paiement incomplet, de l'avis de changement de coordonnées de paiement, de la confirmation d’avis de paiement, de la confirmation de livraison, de la demande de libération de la retenue de garantie, du remerciement pour paiement reçu du mot au contact de paiement, du contrôle de réception et du relevé de compte, sans passer par une traduction automatique mot à mot.
 
 ## Comment l'avantage fonctionne
 
@@ -133,6 +134,7 @@ L’interface bascule entre **anglais, français et espagnol**. Surtout, chaque 
 - **Les clients le voient.** Chaque devis, facture et relance qu'un client reçoit vient d'ici : les contreparties découvrent le kit à travers les documents eux-mêmes.
 
 - **La date de cycle fait aussi partie du dossier** : la date qu'un client nomme pour son cycle de paiement est conservée sur la facture et voyage avec la sauvegarde, de sorte que l'argent programmé n'est jamais confondu avec l'argent espéré, et que l'attente est portée par le dossier, pas par la mémoire.
+- **Le relevé de compte fait aussi partie du dossier** : quels clients ont reçu le compte complet, et lesquels ne l'ont pas reçu, se compte à partir des relevés consignés sur chaque facture, de sorte que le rapprochement que le client confirme contre ses propres écritures est lui-même dans le dossier.
 
 ## Local d'abord et privé
 

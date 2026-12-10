@@ -78,6 +78,7 @@ With this tool, we:
 - Export and import a **JSON backup** of everything
 
 - **Ask if it is in the next payment run**: a payment run check written in English, French, and Spanish, addressed to the person who pays, asks them to confirm the invoice is inside their next payment run, to name that run's date, and to name anything missing for it to be included while there is still time to send it. Record the run date the client names and the suggested next step waits for that date instead of chasing through it; a run that passes with the invoice still open returns it to the chase, marked as passed. A Payment runs view totals every open invoice by currency: in a run, run passed, asked with no date named, and not asked yet.
+- **Send the full account statement**: an account statement written in English, French, and Spanish lists every invoice issued to one client, what has been paid against each one, and what is still open, with totals per currency and no new charges on it. It asks the client to check the statement against their own records and confirm the balance, or name the line that differs, a missing invoice, an unrecorded payment, or a missing credit. Composing it is logged on every invoice it covers, and an Account statements view rolls every client account up by currency: invoices carried, invoiced, settled, still open, and how many of its invoices a statement has covered.
 
 ## Who we built it for
 
@@ -85,7 +86,7 @@ Freelancers, trades, consultants, studios, and small service teams who bill clie
 
 ## Trilingual, properly
 
-The interface switches between **English, Français, and Español**. More importantly, each document carries its own language: a client who receives French documents gets a French invoice and French reminders, even if we work in English day to day. The reminder templates are written in each language, heads-up, polite, firm, and final, and so are the three quote follow-ups, check-in, follow-up, and closing note, the deposit request, the payment-plan offer, the promise confirmation, the dispute acknowledgement, the credit note, the withholding note, the refund note, the returned payment note, the short payment enquiry, the payment details change notice, the remittance confirmation, the delivery confirmation, the retention release request, the payment-received thank-you, the payment-contact note, and the receipt check, not passed through word-for-word machine translation.
+The interface switches between **English, Français, and Español**. More importantly, each document carries its own language: a client who receives French documents gets a French invoice and French reminders, even if we work in English day to day. The reminder templates are written in each language, heads-up, polite, firm, and final, and so are the three quote follow-ups, check-in, follow-up, and closing note, the deposit request, the payment-plan offer, the promise confirmation, the dispute acknowledgement, the credit note, the withholding note, the refund note, the returned payment note, the short payment enquiry, the payment details change notice, the remittance confirmation, the delivery confirmation, the retention release request, the payment-received thank-you, the payment-contact note, the receipt check, and the account statement, not passed through word-for-word machine translation.
 
 ## How the moat works
 
@@ -133,6 +134,7 @@ The interface switches between **English, Français, and Español**. More import
 - **Clients see it.** Every quote, invoice, and reminder a client receives came from here, counterparties discover the kit through the documents themselves.
 
 - **The run date is part of the record too**: the date a client names for their payment run is stored on the invoice and travels with the backup, so scheduled money is never confused with hoped-for money, and the waiting is done by the record, not by memory.
+- **The account statement is part of the record too**: which clients have been sent the full account, and which have not, is counted from the statements logged on each invoice, so the reconciliation the client confirms against their own books is itself on record here.
 
 ## Local-first and private
 
