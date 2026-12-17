@@ -35,7 +35,7 @@ The kit opens with a fictional business, Verano Studio, so every section shows r
 
 ## Languages
 
-The interface offers 76 languages: English as the source, French and Spanish as hand-set dictionaries, and the rest through the same translate flow the OVIA site uses. Documents and reminders are written in English, French and Spanish, chosen per client.
+The interface offers 76 languages: English as the source, French and Spanish as hand-set dictionaries, and the rest through the same translate flow the OVIA site uses. Documents and reminders are written in English, French and Spanish, chosen per client. The hand-set dictionaries cover the whole interface in French and Spanish, the base form labels and the field-title rename prompt included.
 
 ## Your data
 

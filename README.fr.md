@@ -35,7 +35,7 @@ Le kit s'ouvre avec une entreprise fictive, Verano Studio, pour que chaque secti
 
 ## Langues
 
-L'interface propose 76 langues : l'anglais comme source, le français et l'espagnol comme dictionnaires établis à la main, et le reste par le même flux de traduction que le site d'OVIA. Les documents et les relances sont écrits en anglais, en français et en espagnol, choisis par client.
+L'interface propose 76 langues : l'anglais comme source, le français et l'espagnol comme dictionnaires établis à la main, et le reste par le même flux de traduction que le site d'OVIA. Les documents et les relances sont écrits en anglais, en français et en espagnol, choisis par client. Les dictionnaires établis à la main couvrent toute l'interface en français et en espagnol, y compris les libellés des formulaires de base et la demande de renommage des titres de champs.
 
 ## Vos données
 

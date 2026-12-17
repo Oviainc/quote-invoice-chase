@@ -35,7 +35,7 @@ El kit se abre con un negocio ficticio, Verano Studio, para que cada sección mu
 
 ## Idiomas
 
-La interfaz ofrece 76 idiomas: el inglés como fuente, el francés y el español como diccionarios establecidos a mano, y el resto por el mismo flujo de traducción que usa el sitio de OVIA. Los documentos y los recordatorios se escriben en inglés, francés y español, elegidos por cliente.
+La interfaz ofrece 76 idiomas: el inglés como fuente, el francés y el español como diccionarios establecidos a mano, y el resto por el mismo flujo de traducción que usa el sitio de OVIA. Los documentos y los recordatorios se escriben en inglés, francés y español, elegidos por cliente. Los diccionarios establecidos a mano cubren toda la interfaz en francés y español, incluidas las etiquetas de los formularios base y la solicitud para renombrar los títulos de los campos.
 
 ## Sus datos
 
