@@ -1,12 +1,10 @@
 # Devis → Facture → Relance
 
-**Un kit de devis, de factures et de relances de paiement pour les entreprises de services, local d'abord. Sans compte, sans abonnement.**
-
-**Outil en ligne :** https://oviainc.github.io/quote-invoice-chase/
-
-![Flux de travail : devis, facture, relance, payé](assets/workflow.svg)
+Devis, Facture, Relance fait passer une entreprise de services du devis à la facture puis au paiement, avec des relances écrites en français, anglais et espagnol.
 
 ![Aperçu de l'outil : l'éditeur de documents et le compositeur de relances côte à côte](assets/preview.svg)
+
+**Essayez-le :** https://oviainc.github.io/quote-invoice-chase/
 
 ## OVIA Inc Studio Lab
 
