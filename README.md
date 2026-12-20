@@ -1,12 +1,10 @@
 # Quote → Invoice → Chase
 
-**A local-first quote, invoice, and payment-reminder kit for service businesses. No account, no subscription.**
-
-**Live tool:** https://oviainc.github.io/quote-invoice-chase/
-
-![Workflow: quote, invoice, reminder, paid](assets/workflow.svg)
+Quote Invoice Chase takes a service business from quote to invoice to paid, with payment reminders written in English, French and Spanish.
 
 ![Preview of the tool: document editor and reminder composer side by side](assets/preview.svg)
+
+**Try it:** https://oviainc.github.io/quote-invoice-chase/
 
 ## OVIA Inc Studio Lab
 
