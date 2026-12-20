@@ -1,12 +1,10 @@
 # Presupuesto → Factura → Cobro
 
-**Un kit de presupuestos, facturas y recordatorios de pago para empresas de servicios, local primero. Sin cuenta, sin suscripción.**
-
-**Herramienta en vivo:** https://oviainc.github.io/quote-invoice-chase/
-
-![Flujo de trabajo: presupuesto, factura, recordatorio, pagado](assets/workflow.svg)
+Presupuesto, Factura, Cobro lleva una empresa de servicios del presupuesto a la factura y al cobro, con recordatorios de pago escritos en español, inglés y francés.
 
 ![Vista previa de la herramienta: el editor de documentos y el compositor de recordatorios, lado a lado](assets/preview.svg)
+
+**Pruébelo:** https://oviainc.github.io/quote-invoice-chase/
 
 ## OVIA Inc Studio Lab
 
